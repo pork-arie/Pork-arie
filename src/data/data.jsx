@@ -56,6 +56,7 @@ export const toolkit = [
     title: "Interfaces",
     tools: [
       "React",
+      "TypeScript",
       "Vite",
       "Tailwind CSS",
       "JavaScript",
@@ -66,7 +67,7 @@ export const toolkit = [
   {
     group: "Backend",
     title: "Logic & APIs",
-    tools: ["Node.js", "Express", "PHP", "JWT", "Nodemailer", "Kotlin"],
+    tools: ["Node.js", "Express", "PHP", "JWT", "Nodemailer", "Kotlin","Python"],
   },
   {
     group: "Data",
