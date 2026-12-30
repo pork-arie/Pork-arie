@@ -45,6 +45,7 @@ function Main() {
     ["LinkedIn", socials.linkedin],
     ["Instagram", socials.instagram],
     ["Facebook", socials.facebook],
+    ["Ko-fi", socials.Kofi],
   ].filter(([, url]) => url);
 
   return (

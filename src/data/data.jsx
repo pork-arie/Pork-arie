@@ -4,6 +4,9 @@ import hubspot from "../assets/certproj/hubspot.webp";
 import bas from "../assets/certproj/makebascert.webp";
 import adv from "../assets/certproj/makeadcert.webp";
 
+import merriloRoom from "../assets/certproj/merilo2.png";
+import merriloEditor from "../assets/certproj/merilo.png";
+
 import gym1 from "../assets/certproj/gymtrack-2.webp";
 import gym4 from "../assets/certproj/gymtrack-1.webp";
 import gym2 from "../assets/certproj/gymtrack-3.webp";
@@ -43,6 +46,7 @@ export const socials = {
   linkedin: "https://www.linkedin.com/in/ariel-angel-bangcale-38461434b",
   facebook: "https://www.facebook.com/anghel.bangcale/",
   instagram: "https://www.instagram.com/pork_ari3/",
+  Kofi: "https://ko-fi.com/aannggheell",
 };
 
 // Toolkit section: three columns of tools. Add or remove names freely.
@@ -91,6 +95,41 @@ export const toolkit = [
 export const project = [
   {
     id: 1,
+    name: "Merrilo",
+    kind: "3D New Year rooms · Live web app",
+    platform: "Interactive web app",
+    builtFor: "Friends and families celebrating apart",
+    theme: { color: "#534287", soft: "#F0EBFF", glow: "rgba(174,149,240,.28)" },
+    captions: ["New Year countdown and nine wishes", "Room editor"],
+    short:
+      "Friends and family fill a shared 3D room with photos, gifts and New Year wishes. Guests left nine wishes in the room shown here.",
+    description:
+      "Merrilo has more than 2,000 international users. Hosts can decorate a 3D room and invite friends and family with a link. As the countdown runs, guests add photos to the wall and leave private wishes inside virtual gifts. The room shown here received nine wishes.",
+    
+    img: merriloEditor,
+    img1: merriloRoom,
+    live: "https://merilo.web.app/",
+    github: "",
+    role: "Full-stack developer",
+    problem:
+      "When friends and family spend New Year's Eve apart, their photos and greetings can get buried in a busy group chat.",
+    built: [
+      "An interactive 3D room with a New Year countdown, adjustable lighting, furniture and a photo wall",
+      "Invitation links that let guests visit and leave a wish without signing up",
+      "Real-time updates as guests add gifts, fruit and photos to the room",
+      "A private guestbook where the host can read wishes and review contributions",
+    ],
+    stack: [
+      "React",
+      "TypeScript",
+      "Three.js",
+      "Supabase",
+      "PostgreSQL",
+      "Firebase Hosting",
+    ],
+  },
+  {
+    id: 6,
     name: "GymTrack",
     kind: "Gym management · Solo project",
     platform: "Web app",
